@@ -17,7 +17,6 @@ def read_resume(path):
 
     suffix = path.suffix.lower()
 
-    # Read PDF files
     if suffix == ".pdf":
         text_parts = []
 
@@ -30,19 +29,15 @@ def read_resume(path):
         if not text.strip():
             raise ValueError("No text found (scanned or empty PDF)")
 
-    # Read plain text files
     elif suffix == ".txt":
         text = path.read_text(encoding="utf-8", errors="replace")
 
     else:
         raise ValueError(f"Unsupported file format: {suffix}")
 
-    # Normalize line endings
     text = text.replace("\r\n", "\n")
     text = text.replace("\r", "\n")
 
-    # Remove page-number lines such as:
-    # Page 1, Page 2, 1, 2
     cleaned_lines = []
 
     for line in text.splitlines():
@@ -54,13 +49,11 @@ def read_resume(path):
         if re.fullmatch(r"(page\s*)?\d+(\s*of\s*\d+)?", line, flags=re.IGNORECASE):
             continue
 
-        # Remove common standalone resume headers
         if line.lower() in {"resume", "curriculum vitae", "cv"}:
             continue
 
         cleaned_lines.append(line)
 
-    # Remove extra spaces inside lines
     cleaned_lines = [re.sub(r"\s+", " ", line) for line in cleaned_lines]
 
     text = "\n".join(cleaned_lines).strip()
