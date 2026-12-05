@@ -1,0 +1,6 @@
+Name: Meena R
+Skills: Python, Machine Learning, NumPy
+Experience: 4 years as an ML Engineer
+Education: M.Sc. Data Science
+Strengths: Model development, data preprocessing
+Gaps: No deployment experience mentioned

@@ -1,0 +1,11 @@
+Kavya Reddy
+Junior Python Developer
+
+Skills:
+Python, Git, MySQL
+
+Experience:
+1 year
+
+Education:
+B.Tech Computer Science

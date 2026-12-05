@@ -1,0 +1,23 @@
+
+AI Resume Analyzer - Manual Verification
+Prompt Version: v1.0
+
+Resume 1: resume_01.txt
+Candidate:
+Fields checked: candidate_name, skills, years_of_experience, education, strengths, gaps
+Errors found:
+Error count:
+
+Resume 2: resume_02.txt
+Candidate:
+Fields checked: candidate_name, skills, years_of_experience, education, strengths, gaps
+Errors found:
+Error count:
+
+Resume 3: resume_03.txt
+Candidate:
+Fields checked: candidate_name, skills, years_of_experience, education, strengths, gaps
+Errors found:
+Error count:
+
+Total errors across 3 resumes:

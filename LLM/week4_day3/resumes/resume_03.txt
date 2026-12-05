@@ -1,0 +1,6 @@
+Name: Rahul Verma
+Skills: HTML, CSS, JavaScript, React
+Experience: 1 year as a Frontend Developer
+Education: BCA
+Strengths: UI development, communication
+Gaps: No testing framework mentioned

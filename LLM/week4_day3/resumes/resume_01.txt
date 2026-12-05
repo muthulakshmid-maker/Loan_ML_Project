@@ -1,0 +1,7 @@
+Name: Arun Kumar
+Email: arun@example.com
+Skills: Python, SQL, Pandas, Excel
+Experience: 2 years as a Data Analyst
+Education: B.Sc. Computer Science
+Strengths: Data analysis, problem solving
+Gaps: No cloud experience mentioned

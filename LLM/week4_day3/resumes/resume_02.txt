@@ -1,0 +1,6 @@
+Name: Priya Sharma
+Skills: Java, Spring Boot, MySQL
+Experience: 3 years as a Software Developer
+Education: B.E. Computer Science
+Strengths: Backend development, teamwork
+Gaps: No machine learning experience mentioned
