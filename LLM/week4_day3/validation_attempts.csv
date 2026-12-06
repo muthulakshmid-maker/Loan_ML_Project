@@ -1,0 +1,29 @@
+attempt,status,error_message,token_usage
+1,FAILED,"1 validation error for ResumeData
+years_of_experience
+  Input should be less than or equal to 50 [type=less_than_equal, input_value=75, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.14/v/less_than_equal",Not available - manual ChatGPT workflow
+2,FAILED,"1 validation error for ResumeData
+years_of_experience
+  Input should be less than or equal to 50 [type=less_than_equal, input_value=75, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.14/v/less_than_equal",Not available - manual ChatGPT workflow
+3,FAILED,"1 validation error for ResumeData
+  Invalid JSON: trailing characters at line 1 column 22 [type=json_invalid, input_value='""years_of_experience"": 1...years_of_experience"": 1', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",Not available - manual ChatGPT workflow
+1,FAILED,"1 validation error for ResumeData
+years_of_experience
+  Input should be less than or equal to 50 [type=less_than_equal, input_value=75, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.14/v/less_than_equal",Not available - manual ChatGPT workflow
+2,SUCCESS,,Not available - manual ChatGPT workflow
+1,FAILED,"1 validation error for ResumeData
+skills
+  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/too_short",Not available - manual ChatGPT workflow
+2,FAILED,"1 validation error for ResumeData
+skills
+  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/too_short",Not available - manual ChatGPT workflow
+3,FAILED,"1 validation error for ResumeData
+skills
+  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/too_short",Not available - manual ChatGPT workflow

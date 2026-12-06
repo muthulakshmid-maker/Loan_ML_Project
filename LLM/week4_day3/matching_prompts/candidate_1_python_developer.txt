@@ -1,0 +1,71 @@
+
+You are an AI Resume Matching Assistant.
+
+Your task is to compare the candidate's resume data
+with the given job description.
+
+RESUME DATA:
+{
+  "candidate_name": "Arun Kumar",
+  "skills": [
+    "Python",
+    "SQL",
+    "Pandas",
+    "Excel"
+  ],
+  "years_of_experience": 2,
+  "education": [
+    "B.Sc. Computer Science"
+  ],
+  "strengths": [
+    "Data analysis",
+    "Problem solving"
+  ],
+  "gaps": [
+    "No cloud experience mentioned"
+  ]
+}
+
+JOB DESCRIPTION:
+{
+  "job_id": 1,
+  "job_title": "Python Developer",
+  "required_skills": [
+    "Python",
+    "Django",
+    "REST API",
+    "SQL",
+    "Git"
+  ],
+  "preferred_skills": [
+    "PostgreSQL",
+    "Docker",
+    "AWS"
+  ],
+  "experience_required": 2,
+  "job_description": "We are looking for a Python Developer with experience in Python programming, Django web development, REST API development, SQL databases, and Git. The candidate should be able to develop and maintain backend applications, write clean code, and solve technical problems."
+}
+
+Evaluate the candidate based on:
+1. Required skills
+2. Preferred skills
+3. Relevant work experience
+4. Education and relevant strengths
+
+Scoring rules:
+- Give a score between 0 and 100.
+- Required skills are more important than preferred skills.
+- Do not give credit for skills that are not present in the resume.
+- Do not assume experience or qualifications that are not mentioned.
+- Missing required skills should reduce the score.
+- Be fair and objective.
+- Do not consider the candidate's name or personal identity.
+
+Return only valid JSON in this format:
+
+{
+  "score": 0,
+  "matched_skills": [],
+  "missing_skills": [],
+  "reasoning": ""
+}

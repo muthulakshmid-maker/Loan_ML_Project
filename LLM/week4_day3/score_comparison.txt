@@ -1,0 +1,3 @@
+### AI Score vs Keyword Score
+
+The AI matching system evaluates resumes using skills, experience, education, and relevant strengths. The keyword-based method calculates a score using the number of required skills found in the resume. Keyword scoring is simple, fast, and consistent, but it may miss transferable skills or equivalent skill descriptions. AI matching provides more contextual evaluation, but its scores may vary and can contain bias. Therefore, both methods should be used as supporting tools, and final candidate selection should involve human review.
