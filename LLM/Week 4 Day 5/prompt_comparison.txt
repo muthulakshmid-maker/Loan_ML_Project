@@ -1,0 +1,18 @@
+Prompt Improvement Comparison
+
+Candidate: Arun Kumar
+
+Job Role: Python Developer
+
+Original Prompt:
+Score: [Enter original GPT score]
+Matched Skills: [Enter matched skills]
+Missing Skills: [Enter missing skills]
+
+Improved Prompt:
+Score: [Enter improved GPT score]
+Matched Skills: [Enter matched skills]
+Missing Skills: [Enter missing skills]
+
+Observation:
+The improved prompt provides clearer instructions for identifying skills, avoiding unsupported assumptions, and returning structured JSON. The results should be compared using the same resume and job description to evaluate whether the prompt improved consistency and accuracy.

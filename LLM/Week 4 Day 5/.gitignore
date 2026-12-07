@@ -1,0 +1,5 @@
+.env
+.venv313/
+__pycache__/
+*.pyc
+.coverage

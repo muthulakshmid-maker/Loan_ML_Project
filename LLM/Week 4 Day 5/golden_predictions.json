@@ -1,0 +1,43 @@
+
+[
+{
+  "candidate_name": "Arun Kumar",
+  "predicted_skills": ["Python", "SQL", "Git"],
+  "score": 50
+},
+{
+  "candidate_name": "Priya Sharma",
+  "predicted_skills": ["Java", "Spring Boot", "MySQL"],
+  "score": 100
+},
+{
+  "candidate_name": "Rahul Verma",
+  "predicted_skills": ["HTML", "CSS", "JavaScript", "React"],
+  "score": 100
+},
+{
+  "candidate_name": "Meena R",
+  "predicted_skills": ["Python", "Machine Learning", "NumPy"],
+  "score": 100
+},
+{
+  "candidate_name": "Karthik S",
+  "predicted_skills": ["C++", "Python", "Git"],
+  "score": 100
+},
+{
+  "candidate_name": "Divya N",
+  "predicted_skills": ["SQL", "Power BI", "Tableau"],
+  "score": 100
+},
+{
+  "candidate_name": "Naveen P",
+  "predicted_skills": ["Python", "Django", "PostgreSQL"],
+  "score": 100
+},
+{
+  "candidate_name": "Kavya Reddy",
+  "predicted_skills": ["Python", "Git", "MySQL"],
+  "score": 100
+}
+]
